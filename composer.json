@@ -1,0 +1,13 @@
+{
+    "name": "xxx/widgets-engine",
+    "description": "Simple widgets engine",
+    "type": "library",
+    "license": "UNLICENSE",
+    "autoload": {
+        "psr-4": {
+            "Xxx\\WidgetsEngine\\": "src/"
+        }
+    },
+    "minimum-stability": "dev",
+    "require": {}
+}
